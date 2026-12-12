@@ -332,6 +332,7 @@ p { margin: 0 0 0.8em; }
 .kao { white-space: nowrap; }
 ul.dot { margin: 0 0 1em; padding-left: 1.4em; }
 ul.dot li { margin-bottom: 4px; }
+ul.dot ul.dot { margin: 2px 0 0; }  /* 項目の中の小さな一覧（プロジェクトから出た論文など） */
 
 hr.rainbow {
   border: 0;
